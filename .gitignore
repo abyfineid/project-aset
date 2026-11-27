@@ -26,6 +26,7 @@
 *.key
 *.dump
 *.sql.bak
+/backups/
 
 # debug
 npm-debug.log*
