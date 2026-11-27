@@ -16,10 +16,13 @@ export function AppShell({
 
   return (
     <div className="flex min-h-screen flex-col">
-      <header className="border-b border-zinc-200 bg-white dark:border-zinc-800 dark:bg-zinc-900">
+      <header className="border-b border-zinc-200 bg-white print:hidden dark:border-zinc-800 dark:bg-zinc-900">
         <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4 px-6 py-3">
-          <div className="flex flex-wrap items-center gap-6">
-            <Link href="/dashboard" className="font-bold tracking-tight text-emerald-600 dark:text-emerald-400">
+          <div className="flex flex-wrap items-center gap-5">
+            <Link
+              href="/dashboard"
+              className="font-bold tracking-tight text-emerald-600 dark:text-emerald-400"
+            >
               SIM Aset UNUGHA
             </Link>
             <nav className="flex flex-wrap items-center gap-4 text-sm font-medium text-zinc-700 dark:text-zinc-300">
@@ -27,21 +30,33 @@ export function AppShell({
                 Dashboard
               </Link>
               <Link href="/assets" className="hover:text-emerald-600 dark:hover:text-emerald-400">
-                Register Aset
+                Register
               </Link>
               {canRegister && (
                 <Link href="/assets/new" className="hover:text-emerald-600 dark:hover:text-emerald-400">
                   + Registrasi
                 </Link>
               )}
+              <Link href="/transactions" className="hover:text-emerald-600 dark:hover:text-emerald-400">
+                Transaksi
+              </Link>
+              <Link href="/maintenance" className="hover:text-emerald-600 dark:hover:text-emerald-400">
+                Pemeliharaan
+              </Link>
+              <Link href="/stocktakes" className="hover:text-emerald-600 dark:hover:text-emerald-400">
+                Stock Opname
+              </Link>
+              <Link href="/reports" className="hover:text-emerald-600 dark:hover:text-emerald-400">
+                Laporan &amp; Audit
+              </Link>
               {canReadMaster && (
                 <Link href="/master" className="hover:text-emerald-600 dark:hover:text-emerald-400">
-                  Data Master
+                  Master
                 </Link>
               )}
               {canManageMaster && (
                 <Link href="/admin/users" className="hover:text-emerald-600 dark:hover:text-emerald-400">
-                  Pengguna &amp; Peran
+                  Pengguna
                 </Link>
               )}
             </nav>
