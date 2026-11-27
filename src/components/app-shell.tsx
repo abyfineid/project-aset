@@ -37,6 +37,11 @@ export function AppShell({
                   + Registrasi
                 </Link>
               )}
+              {canRegister && (
+                <Link href="/import" className="hover:text-emerald-600 dark:hover:text-emerald-400">
+                  Impor
+                </Link>
+              )}
               <Link href="/transactions" className="hover:text-emerald-600 dark:hover:text-emerald-400">
                 Transaksi
               </Link>
